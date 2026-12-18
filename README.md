@@ -40,3 +40,8 @@ Le site est alors servi à l'adresse `https://aubelo-34.github.io/casino/`.
 `puzzle.html` : puzzle photo sur le thème du casino. On choisit sa photo et sa mise (24, 32, 48 ou 100 pièces),
 les pièces sont distribuées autour d'un plateau doré, puis on les assemble par glisser-déposer.
 Les pièces s'aimantent entre elles et au plateau, avec combos, jetons, étoiles et écran « Jackpot ».
+
+## Invitation « Défi des 3 Réveillons »
+
+`invitation.html` : version du puzzle avec l'affiche de l'invitation. Le message
+(30 décembre, 16 h) s'affiche une fois l'affiche reconstituée. 24 ou 48 pièces.
